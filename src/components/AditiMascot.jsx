@@ -1679,8 +1679,8 @@ export const AditiMascot = forwardRef(function AditiMascot(
         className="fixed inset-0 bg-white opacity-0 pointer-events-none z-50 transition-opacity"
       />
 
-      {/* Speech Bubble Area - Anchored above the canvas with a fixed baseline so the mascot never jumps */}
-      <div className="w-full flex items-end justify-center min-h-[96px] sm:min-h-[114px] pb-3 sm:pb-4 pointer-events-auto">
+      {/* Speech Bubble Area - Fluid baseline so mascot fits shorter laptop viewports cleanly */}
+      <div className="w-full flex items-end justify-center min-h-[82px] sm:min-h-[96px] lg:min-h-[clamp(76px,11vh,114px)] pb-2 sm:pb-3 pointer-events-auto">
         {menuOpen ? (
           /* Tricks Bubble replacing the text bubble - 4 and 4 columns */
           <div

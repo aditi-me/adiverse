@@ -12,16 +12,16 @@ export default function HeroBanner() {
         ))}
       </div>
 
-      {/* Main Content Area: vertically centered above mascot on phone/tablet, bottom-aligned on desktop */}
-      <div className="relative z-10 w-full flex-1 flex flex-col justify-center lg:justify-end px-6 sm:px-10 lg:px-12 pt-16 pb-[26vh] sm:pt-20 sm:pb-[28vh] lg:pt-0 lg:pb-16 pointer-events-none">
+      {/* Main Content Area: vertically centered above mascot on phone/tablet, fluid bottom-left on desktop */}
+      <div className="relative z-10 w-full flex-1 flex flex-col justify-center lg:justify-end px-6 sm:px-10 lg:px-12 pt-16 pb-[26vh] sm:pt-20 sm:pb-[28vh] lg:pt-[88px] lg:pb-[clamp(1.75rem,5vh,4rem)] pointer-events-none">
         
-        {/* Left Portion: Big impactful Headline & Bio */}
-        <div className="w-full max-w-xl md:max-w-2xl lg:max-w-[48%] xl:max-w-[50%] space-y-2.5 sm:space-y-6 pointer-events-auto">
-          <h1 className="text-[28px] sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-black text-paper tracking-[-0.035em] leading-[1.04] sm:leading-[0.98] lg:leading-[0.96]">
+        {/* Left Portion: Fluid Headline & Bio scaled to fit both laptop heights and wide desktops cleanly */}
+        <div className="w-full max-w-xl md:max-w-2xl lg:max-w-[52%] xl:max-w-[50%] space-y-2.5 sm:space-y-4 lg:space-y-[clamp(0.85rem,2.2vh,1.5rem)] pointer-events-auto">
+          <h1 className="text-[28px] sm:text-5xl md:text-6xl lg:text-[clamp(2.5rem,min(5.2vw,8.2vh),5.8rem)] font-black text-paper tracking-[-0.035em] leading-[1.04] sm:leading-[0.98] lg:leading-[0.96]">
             Crafting digital experiences with code, curiosity, &amp; character.
           </h1>
 
-          <p className="text-xs sm:text-base lg:text-lg text-paper/85 leading-[1.45] sm:leading-relaxed font-normal max-w-xl">
+          <p className="text-xs sm:text-base lg:text-[clamp(0.875rem,min(1.15vw,2vh),1.125rem)] text-paper/85 leading-[1.45] sm:leading-relaxed font-normal max-w-xl">
             Hi, I’m Aditi. I build fast, delightful, and interactive web applications with modern frontend engineering and playful micro-interactions. Zero database bloat, lightweight Jamstack architecture, and ready for instant hosting on Netlify or Vercel.
           </p>
         </div>

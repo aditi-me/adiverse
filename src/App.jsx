@@ -43,16 +43,18 @@ const PROJECT_NEXT_ANNOUNCEMENTS = {
   p3: 'Let’s move to get in touch!',
 };
 
+const getMascotWidthForViewport = (w, h) => {
+  if (w < 640) return Math.round(Math.min(w * 0.72, h * 0.36, 300));
+  if (w < 1024) return Math.round(Math.min(w * 0.48, h * 0.42, 460));
+  // Desktop & laptops: scale by both viewport width AND height so smaller-resolution laptops don't clip vertically
+  return Math.round(Math.max(360, Math.min(w * 0.44, h * 0.74, 720)));
+};
+
 const getInitialLayout = () => {
   if (typeof window === 'undefined') return { x: 0, width: 720 };
   const w = window.innerWidth;
   const h = window.innerHeight;
-  let mw = 720;
-  if (w < 640) mw = Math.round(Math.min(w * 0.72, h * 0.38, 300));
-  else if (w < 768) mw = 400;
-  else if (w < 1024) mw = 500;
-  else if (w < 1280) mw = 620;
-  else mw = 720;
+  const mw = getMascotWidthForViewport(w, h);
   return {
     x: Math.max(0, w - mw),
     width: mw,
@@ -289,13 +291,8 @@ function App() {
     const w = window.innerWidth;
     const h = window.innerHeight;
 
-    // Responsive mascot width
-    let mw = 720;
-    if (w < 640) mw = Math.round(Math.min(w * 0.72, h * 0.38, 300));
-    else if (w < 768) mw = 400;
-    else if (w < 1024) mw = 500;
-    else if (w < 1280) mw = 620;
-    else mw = 720;
+    // Device-aware mascot width (considers both viewport width and height for smaller-resolution laptops)
+    const mw = getMascotWidthForViewport(w, h);
 
     setMascotWidth(mw);
 

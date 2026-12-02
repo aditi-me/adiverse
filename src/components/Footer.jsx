@@ -331,7 +331,7 @@ export const Footer = forwardRef(function Footer({ mascotRef }, ref) {
     <footer
       ref={ref}
       id="contact"
-      className="relative z-40 w-full bg-[#0a0a0c] text-white min-h-[90vh] lg:min-h-screen py-20 sm:py-28 lg:py-32 px-6 sm:px-12 lg:px-20 flex flex-col justify-between overflow-hidden selection:bg-white selection:text-black border-t border-white/10"
+      className="relative z-40 w-full bg-[#0a0a0c] text-white min-h-[90vh] lg:min-h-screen py-14 sm:py-20 lg:py-[clamp(2.5rem,7vh,6.5rem)] px-6 sm:px-12 lg:px-20 flex flex-col justify-between overflow-hidden selection:bg-white selection:text-black border-t border-white/10"
     >
       {/* Flying Accessories Layer — Pure items flowing freely with no circles or text */}
       {flyingActive && (
@@ -378,19 +378,19 @@ export const Footer = forwardRef(function Footer({ mascotRef }, ref) {
 
       {/* Top & Middle Section: Headline & Contact Email */}
       <div className="relative z-10 max-w-5xl">
-        <div className="space-y-4 sm:space-y-6">
-          <h2 className="text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-black tracking-tight text-white leading-[0.98]">
+        <div className="space-y-3 sm:space-y-5 lg:space-y-[clamp(0.75rem,2vh,1.5rem)]">
+          <h2 className="text-5xl sm:text-7xl md:text-7xl lg:text-[clamp(3.75rem,min(7.5vw,11vh),8rem)] font-black tracking-tight text-white leading-[0.98]">
             Got a project?
           </h2>
-          <p className="text-xl sm:text-2xl md:text-3xl font-medium text-white/60 tracking-tight">
+          <p className="text-xl sm:text-2xl lg:text-[clamp(1.25rem,min(2vw,3vh),1.875rem)] font-medium text-white/60 tracking-tight">
             I'm taking on new work.
           </p>
         </div>
 
-        <div className="mt-8 sm:mt-12 lg:mt-16">
+        <div className="mt-8 sm:mt-10 lg:mt-[clamp(1.5rem,4vh,3.5rem)]">
           <a
             href="mailto:aditibiswas513@gmail.com"
-            className="inline-block text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-normal text-white underline underline-offset-[10px] sm:underline-offset-[14px] decoration-white/40 hover:decoration-white hover:opacity-90 transition-all"
+            className="inline-block text-2xl sm:text-3xl md:text-4xl lg:text-[clamp(1.75rem,min(3vw,4.5vh),3rem)] font-normal text-white underline underline-offset-[10px] sm:underline-offset-[14px] decoration-white/40 hover:decoration-white hover:opacity-90 transition-all"
           >
             aditibiswas513@gmail.com
           </a>
@@ -398,7 +398,7 @@ export const Footer = forwardRef(function Footer({ mascotRef }, ref) {
       </div>
 
       {/* Bottom Section: 3 Columns Grid for Links, Dress me up (Flying Catch Game) & Show a trick */}
-      <div className="relative z-10 pt-16 sm:pt-20 lg:pt-24 pb-48 sm:pb-56 lg:pb-12">
+      <div className="relative z-10 pt-12 sm:pt-16 lg:pt-[clamp(2rem,5vh,5rem)] pb-[24vh] sm:pb-[26vh] lg:pb-6">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 max-w-5xl items-start">
           
           {/* Column 1: LinkedIn & Copyright (3 cols) */}

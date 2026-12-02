@@ -92,8 +92,8 @@ export const AboutSection = forwardRef(function AboutSection({ onProgressUpdate 
             {/* Left Portion: Reserved space for the Left-docked Mascot */}
             <div className="hidden lg:block lg:col-span-5 h-full pointer-events-none" />
 
-            {/* Right Portion: The 2 Editorial Paragraphs with 50px padding on desktop, compact bottom clearance on phone for mascot */}
-            <div className="col-span-12 lg:col-span-7 flex flex-col justify-center pt-4 pb-[24vh] sm:pb-[26vh] lg:py-[50px] space-y-4 sm:space-y-8 lg:space-y-10 pl-0 lg:pl-6 xl:pl-10 pointer-events-auto">
+            {/* Right Portion: The 2 Editorial Paragraphs with fluid spacing so all laptop heights stay balanced */}
+            <div className="col-span-12 lg:col-span-7 flex flex-col justify-center pt-4 pb-[24vh] sm:pb-[26vh] lg:py-[50px] space-y-4 sm:space-y-6 lg:space-y-[clamp(1rem,3vh,2.5rem)] pl-0 lg:pl-6 xl:pl-10 pointer-events-auto">
               
               {/* Section Sub-heading / Tag */}
               <div className="flex items-center gap-2 mb-0.5 sm:mb-2">
@@ -111,7 +111,7 @@ export const AboutSection = forwardRef(function AboutSection({ onProgressUpdate 
                 return (
                   <p
                     key={pIdx}
-                    className={`text-[17px] sm:text-2xl md:text-3xl lg:text-[32px] xl:text-[36px] leading-[1.35] lg:leading-[1.32] tracking-[-0.02em] transition-all duration-300 ${
+                    className={`text-[17px] sm:text-2xl md:text-3xl lg:text-[clamp(1.25rem,min(2.1vw,3.4vh),2.25rem)] leading-[1.35] lg:leading-[1.32] tracking-[-0.02em] transition-all duration-300 ${
                       isParagraphActive ? 'scale-[1.006]' : 'scale-100'
                     }`}
                   >

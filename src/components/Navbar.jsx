@@ -2,7 +2,7 @@ import React from 'react';
 
 export default function Navbar({ onContactClick }) {
   return (
-    <header className="absolute top-0 left-0 w-full z-20 pt-7 sm:pt-9 px-6 sm:px-10 lg:px-12 flex items-start justify-between pointer-events-auto">
+    <header className="absolute top-0 left-0 w-full z-20 pt-5 sm:pt-7 lg:pt-[clamp(1.25rem,3vh,2.25rem)] px-6 sm:px-10 lg:px-12 flex items-start justify-between pointer-events-auto">
       {/* Left: Brand Name & Title (matching reference) */}
       <div className="flex flex-col">
         <a 
